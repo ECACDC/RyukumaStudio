@@ -27,6 +27,13 @@ const products = [
     href: "/products/horror-facility",
     preview: "https://img.youtube.com/vi/qPPLc4leNi4/maxresdefault.jpg",
   },
+  {
+    name: "Dark Fantasy Cathedral",
+    usd: "$50.00",
+    robux: "R$15000",
+    href: "/products/dark-fantasy-cathedral",
+    preview: "https://img.youtube.com/vi/MLt5u0L_hYA/maxresdefault.jpg",
+  },
 ];
 
 export default function Home() {
