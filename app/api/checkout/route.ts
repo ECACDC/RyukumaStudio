@@ -24,6 +24,11 @@ const products = {
     description: "Optimized Roblox horror facility with 20+ fully decorated custom rooms and easy implementation.",
     unitAmount: 999,
   },
+  "dark-fantasy-cathedral": {
+    name: "Ryukuma Studios Dark Fantasy Cathedral",
+    description: "Custom Blender models optimized for Roblox, including FBX and RBXL files.",
+    unitAmount: 5000,
+  },
 } as const;
 
 type ProductId = keyof typeof products;
