@@ -32,7 +32,7 @@ const products = [
     usd: "$50.00",
     robux: "R$15000",
     href: "/products/dark-fantasy-cathedral",
-    preview: "https://img.youtube.com/vi/MLt5u0L_hYA/maxresdefault.jpg",
+    preview: "/DarkFantasyCathedralThumbnail3.png",
   },
 ];
 
