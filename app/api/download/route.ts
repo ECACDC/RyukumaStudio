@@ -10,6 +10,7 @@ const files = {
   "sword-pack": { key: "sword-bundle.zip" },
   "fantasy-lobby-map": { key: "fantasy-lobby-map.rbxl" },
   "horror-facility": { key: "horror-facility.rbxl" },
+  "dark-fantasy-cathedral": { key: "dark-fantasy-cathedral.zip" },
 } as const;
 
 export async function GET(request: NextRequest) {
