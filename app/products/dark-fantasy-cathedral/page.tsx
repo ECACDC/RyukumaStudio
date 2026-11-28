@@ -1,6 +1,6 @@
 const features = [
   "All models custom-made in Blender by Ryukuma Studios.",
-  "Includes both .fbx and .rbxl files.",
+  "Includes .blend, .fbx, and .rbxl files.",
   "Optimized for Roblox.",
 ];
 
