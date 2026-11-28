@@ -7,6 +7,7 @@ const products = {
   "sword-pack": "Sword Bundle Pack",
   "fantasy-lobby-map": "Fantasy Lobby Map",
   "horror-facility": "Horror Facility",
+  "dark-fantasy-cathedral": "Dark Fantasy Cathedral",
 } as const;
 
 export default async function PurchaseSuccess({
