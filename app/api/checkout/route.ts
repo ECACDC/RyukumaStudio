@@ -26,7 +26,7 @@ const products = {
   },
   "dark-fantasy-cathedral": {
     name: "Ryukuma Studios Dark Fantasy Cathedral",
-    description: "Custom Blender models optimized for Roblox, including FBX and RBXL files.",
+    description: "Custom Blender models optimized for Roblox, including BLEND, FBX, and RBXL files.",
     unitAmount: 5000,
   },
 } as const;
