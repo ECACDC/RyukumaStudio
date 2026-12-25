@@ -1,3 +1,5 @@
+import SiteHeader from "../../components/SiteHeader";
+
 const features = [
   "Optimized for Roblox.",
   "20+ custom rooms, fully decorated.",
@@ -7,12 +9,9 @@ const features = [
 export default function HorrorFacilityPage() {
   return (
     <main>
-      <header className="nav shell">
-        <a className="brand" href="/"><img className="brandLogo" src="/TransparentLogoRS.png" alt="" aria-hidden="true" /><span>RYUKUMA STUDIOS</span></a>
-        <nav className="navLinks"><a href="/">Home</a><a href="/contact">Contact Us</a><a href="/terms">Terms &amp; Refunds</a></nav>
-      </header>
+      <SiteHeader active="shop" />
       <section className="detailPage shell">
-        <a className="backButton" href="/" aria-label="Back to store">‹</a>
+        <a className="backButton" href="/shop" aria-label="Back to store">‹</a>
         <div className="detailTop">
           <div><div className="eyebrow">MAP</div><h1>Horror Facility</h1></div>
           <div className="price">$9.99 <span>USD</span><span className="robuxPrice">R$3999</span></div>
