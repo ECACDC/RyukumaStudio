@@ -1,3 +1,5 @@
+import SiteHeader from "../../components/SiteHeader";
+
 const features = [
   "Custom-made animations.",
   "Clean scripts using ModuleScripts.",
@@ -8,12 +10,9 @@ const features = [
 export default function CombatSystemPage() {
   return (
     <main>
-      <header className="nav shell">
-        <a className="brand" href="/"><img className="brandLogo" src="/TransparentLogoRS.png" alt="" aria-hidden="true" /><span>RYUKUMA STUDIOS</span></a>
-        <nav className="navLinks"><a href="/">Home</a><a href="/contact">Contact Us</a><a href="/terms">Terms & Refunds</a></nav>
-      </header>
+      <SiteHeader active="shop" />
       <section className="detailPage shell">
-        <a className="backButton" href="/" aria-label="Back to store">‹</a>
+        <a className="backButton" href="/shop" aria-label="Back to store">‹</a>
         <div className="detailTop">
           <div><div className="eyebrow">COMBAT</div><h1>Combat System</h1></div>
           <div className="price">$5.99 <span>USD</span><span className="robuxPrice">R$2999</span></div>
