@@ -45,14 +45,12 @@ export default function Shop() {
     <main>
       <SiteHeader active="shop" />
 
-      <div className="robuxNotice shell">
-        <strong>Ryukuma Studios Asset Store</strong>
-        <img className="heroStudioLogo" src="/TransparentLogoRS.png" alt="Ryukuma Studios RS logo" />
-      </div>
-
-      <section className="storeHeader shell">
-        <h1>Assets</h1>
-        <p>Browse Roblox systems, packs, and assets.</p>
+      <section className="pageHero shopHero shell">
+        <div>
+          <h1>Asset Store<span className="accentPeriod">.</span></h1>
+          <p>Browse Roblox-ready systems, packs and environments.</p>
+        </div>
+        <img className="pageHeroLogo" src="/TransparentLogoRS.png" alt="" />
       </section>
 
       <section className="catalog shell">
@@ -61,14 +59,10 @@ export default function Shop() {
             <a className="assetCard" href={product.href} key={product.name}>
               <div className="assetPreview">
                 <img src={product.preview} alt={product.name} />
-                <div className="assetOverlay">
-                  <div className="assetOverlayContent">
-                    <div className="assetName">{product.name}</div>
-                    <div className="assetPrice">
-                      {product.usd}{product.robux ? ` · ${product.robux}` : ""}
-                    </div>
-                  </div>
-                </div>
+              </div>
+              <div className="assetInfo">
+                <div className="assetName">{product.name}</div>
+                <div className="assetPrice"><strong>{product.usd}</strong>{product.robux && <span>{product.robux}</span>}</div>
               </div>
             </a>
           ))}
