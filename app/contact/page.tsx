@@ -1,10 +1,9 @@
+import SiteHeader from "../components/SiteHeader";
+
 export default function ContactPage() {
   return (
     <main>
-      <header className="nav shell">
-        <a className="brand" href="/"><img className="brandLogo" src="/TransparentLogoRS.png" alt="" aria-hidden="true" /><span>RYUKUMA STUDIOS</span></a>
-        <nav className="navLinks"><a href="/">Home</a><a href="/contact">Contact Us</a><a href="/terms">Terms & Refunds</a></nav>
-      </header>
+      <SiteHeader active="contact" />
 
       <section className="contactPage shell">
         <h1>Join our Discord server!</h1>
